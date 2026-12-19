@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Portfolio</title>
+  <meta name="description" content="Portfolio of Muhammad Sohail, student developer and designer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Manrope:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="spot" id="spot"></div>
+
+  <header class="nav">
+    <a href="#home" class="logo">YN.</a>
+    <nav>
+      <a href="#about">About</a><a href="#projects">Projects</a>
+      <a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" class="theme" aria-label="Switch light or dark theme"></button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="hello">Hi, I'm</p>
+      <h1 id="name" aria-label="Muhammad Sohail">Your Name</h1>
+      <p class="role">I build <span id="typed"></span><span class="caret"></span></p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <p class="hint">Move your mouse over my name</p>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>C++</span><span>Git</span><span>Figma</span><span>Responsive
+          design</span>
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>C++</span><span>Git</span><span>Figma</span><span>Responsive
+          design</span>
+      </div>
+    </div>
+
+    <section id="about" class="wrap about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <p>I'm a student from Bahawalpur, Pakistan. I enjoy turning ideas into websites that are fast, clear and fun to
+          use. Replace this paragraph with two or three sentences about you, what you study and what you want to learn
+          next.</p>
+        <ul class="stats">
+          <li><b data-count="10">0</b><span>Projects built</span></li>
+          <li><b data-count="3">0</b><span>Years coding</span></li>
+          <li><b data-count="5">0</b><span>Languages learned</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card" data-tilt>
+          <div class="thumb t1"></div>
+          <h3>Weather App</h3>
+          <p>Shows live weather for any city using a public API.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <a href="#" class="link">View project</a>
+        </article>
+        <article class="card" data-tilt>
+          <div class="thumb t2"></div>
+          <h3>Todo Manager</h3>
+          <p>Add, finish and filter tasks. Saves everything in the browser.</p>
+          <div class="tags"><span>JavaScript</span><span>LocalStorage</span></div>
+          <a href="#" class="link">View project</a>
+        </article>
+        <article class="card" data-tilt>
+          <div class="thumb t3"></div>
+          <h3>School Management</h3>
+          <p>Records students, classes and marks in a simple dashboard.</p>
+          <div class="tags"><span>Python</span><span>SQL</span></div>
+          <a href="#" class="link">View project</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="journey" class="wrap">
+      <h2>Journey</h2>
+      <ol class="timeline">
+        <li><time>2024 – now</time>
+          <h3>BS Software Engineering</h3>
+          <p>Islamia University of Bahawalpur.</p>
+        </li>
+        <li><time>2023</time>
+          <h3>First website</h3>
+          <p>Built and published my first site.</p>
+        </li>
+        <li><time>2021</time>
+          <h3>Started programming</h3>
+          <p>Learned the basics of C++ and Python.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h2>Let's work together</h2>
+      <form id="form" novalidate>
+        <label>Name<input name="name" required></label>
+        <label>Email<input name="email" type="email" required></label>
+        <label>Message<textarea name="msg" rows="4" required></textarea></label>
+        <button class="btn primary" type="submit">Send message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Muhammad Sohail</p>
+    <p><a href="https://github.com/msohail3249-png">GitHub</a> · <a
+        href="https://www.linkedin.com/in/muhammad-sohail-85560b457/">LinkedIn</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
