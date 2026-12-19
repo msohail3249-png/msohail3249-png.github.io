@@ -2,10 +2,10 @@ const $ = (s, all) => all ? [...document.querySelectorAll(s)] : document.querySe
 
 // Theme toggle (remembers choice)
 const root = document.documentElement;
-try { root.dataset.theme = localStorage.getItem('theme') || 'light'; } catch { }
+try { root.dataset.theme = localStorage.getItem('theme') || 'light'; } catch {}
 $('#theme').onclick = () => {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  try { localStorage.setItem('theme', root.dataset.theme); } catch { }
+  try { localStorage.setItem('theme', root.dataset.theme); } catch {}
 };
 
 // Hero name: letters get bolder near the mouse
@@ -56,8 +56,10 @@ const io = new IntersectionObserver(es => es.forEach(e => {
     const id = setInterval(() => { n.textContent = ++v; if (v >= end) clearInterval(id); }, 1200 / end);
   });
   io.unobserve(e.target);
-}), { threshold: .25 });
+}), { threshold: 0, rootMargin: "0px 0px -8% 0px" });
 $('.reveal, .stats', true).forEach(el => io.observe(el));
+// Safety net: never leave content hidden
+setTimeout(() => $('.reveal', true).forEach(el => el.classList.add('in')), 3000);
 
 // 3D tilt on project cards
 $('[data-tilt]', true).forEach(c => {

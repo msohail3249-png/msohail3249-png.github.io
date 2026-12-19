@@ -1,3 +1,3 @@
-# Portfolio
-Edit index.html (text), css/style.css (colors in :root), js/script.js (typing words, email in mailto).
-Open index.html in a browser to test. Publish free with GitHub Pages or Netlify.
+# M Sohail Portfolio
+Put your photo at images/profile.jpg (square, JPG). Open index.html to test.
+Edit text in index.html, colors in css/style.css (:root), behavior in js/script.js.
